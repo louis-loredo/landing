@@ -1,0 +1,25 @@
+.container {
+  width: 700px;
+  margin: 0 auto;
+}
+
+/* For a screen < 960px */
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+/* For a screen < 720px */
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+/* For a screen < 540px */
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
